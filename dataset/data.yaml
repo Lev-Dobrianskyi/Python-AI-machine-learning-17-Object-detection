@@ -1,0 +1,9 @@
+train: images/train
+val: images/val
+nc: 5
+names:
+  0: ControlPanel
+  1: Robot
+  2: Apple
+  3: Leaf
+  4: Tree
